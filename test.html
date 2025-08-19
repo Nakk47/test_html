@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        table, tr,th,td{
+            border: 1px solid black;
+            border-collapse: collapse;
+            color: chartreuse;
+ 
+
+        }
+        td {
+            background-color: rgb(16, 175, 175);
+            color: azure;
+        }
+    </style>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table>
+        <tr>
+            <th rowspan="2">Subscription</th>
+            <th colspan="2">price</th>
+
+        </tr>
+        <tr>
+            <th colspan="2">
+                day
+            </th>
+        </tr>
+        <tr>
+            <td>free</td>
+            <td>free</td>
+            <td>N/A</td>
+        </tr>
+        <tr>
+            <td>personal</td>
+            <td>$9.99</td>
+            <td>Weekdays</td>
+        </tr>
+        <tr>
+            <td>business</td>
+            <td>$49.99</td>
+            <td>24/7</td>
+        </tr>
+    </table>
+    <br>
+    <br>
+    <table>
+        <tr>
+            <th rowspan="3">name</th>
+            <th colspan="3">age</th>
+      
+        </tr>
+        <tr>
+            <th colspan="3">coutry</th>
+        </tr>
+        <tr>
+            <th colspan="3">gender</th>
+        </tr>
+        <tr>
+
+            <td>alice</td>
+            <td>23</td>
+            <td>usa</td>
+            <td>male</td>
+        </tr>
+        <tr>
+
+            <td>bob</td>
+            <td>30</td>
+            <td>cambodia</td>
+            <td>male</td>
+        </tr>
+        <tr>
+
+            <td>alice</td>
+            <td>23</td>
+            <td>usa</td>
+            <td>male</td>
+        <tr>
+
+        </tr>
+        
+    </table>
+<br><br>
+    <input type="text"name="username"placeholder="enter your name">
+    <br><br>
+    
+    <form action="" method="post">
+        <label for="id_of_input">passoword:</label>
+        <input type="password"password="password"placeholder="enter your password">
+    
+    </form>
+    <br>
+     <form action="" method="post">
+        <label for="input number">age:</label>
+        <input type="number" id="age" name="age" min="0" max="10" >
+    
+    </form>
+    <select name="hi" id="gender">
+        <option value="male">male </option>
+        <option value="female">female</option>
+        <option value="other">other.</option>
+    </select>
+    <form action="" method="post">
+        <label for="range:"></label>
+        <input type="range" step="1" value="5" name="range"  min="0" max="15">
+    
+    </form>
+    <textarea name="textarea" id="comments" rows="1" cols="10" placeholder="enter your question"></textarea>
+    <input type="button">
+    <br>
+    <button>submit</button>
+    
+</body>
+</html>
